@@ -26,7 +26,7 @@ function App() {
         setError(response.data.message || 'Failed to fetch user stats');
       }
     } catch (err) {
-      setError(err.response?.data?.message || 'Server error. Make sure the backend is running at http://localhost:5000');
+      setError(err.response?.data?.message || `Server error. Make sure the backend is running at ${API_BASE_URL}`);
     } finally {
       setLoading(false);
     }
