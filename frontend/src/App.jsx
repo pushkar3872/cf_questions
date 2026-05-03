@@ -5,7 +5,7 @@ import { Search, Download, Loader2, Trophy, AlertCircle, ExternalLink } from 'lu
 const API_BASE_URL = import.meta.env.VITE_BACKEND_URL || 'http://localhost:5000';
 
 function App() {
-  const [handle, setHandle] = useState('baller');
+  const [handle, setHandle] = useState('tourist');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [results, setResults] = useState(null);
@@ -116,8 +116,8 @@ function App() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {Object.entries(results.stats).map(([rating, count], index) => (
-                <div 
-                  key={rating} 
+                <div
+                  key={rating}
                   className="group relative bg-[#1e293b]/30 border border-white/5 rounded-3xl p-6 hover:bg-[#1e293b]/50 transition-all hover:-translate-y-1"
                   style={{ animationDelay: `${index * 100}ms` }}
                 >
