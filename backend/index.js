@@ -19,9 +19,6 @@ app.use(cors({
 
 app.use(express.json());
 
-// Serve static PDFs
-app.use('/pdfs', express.static(path.join(__dirname, 'pdfs')));
-
 // Routes
 app.use('/api', pdfRoutes);
 
